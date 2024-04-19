@@ -3,10 +3,10 @@ name: "CI"
 on:
   pull_request:
   push:
-    # branches:
-    #   - 'master'
-    # tags:
-    #   - '*'
+    branches:
+      - 'master'
+    tags:
+      - '*'
 
 permissions:
   pull-requests: write
